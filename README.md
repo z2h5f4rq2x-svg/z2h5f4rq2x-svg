@@ -29,13 +29,7 @@ C · C++ · MSP430 · STM32 · PID · DSP · MATLAB/Simulink
 **Tools**
 Git · VS Code · SolidWorks · AutoCAD
 
----
 
-### Currently
-
-- B.Eng. Mechatronics at THWS, Germany (graduating 2027)
-- Seeking **Pflichtpraktikum** in autonomous systems / embedded AI — available from **June 2026**
-- Based in Schweinfurt, Germany
 
 ---
 
